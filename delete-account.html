@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WhatTheWhat — Delete your account &amp; data</title>
+<style>
+  :root{ --bg:#faf8ff; --card:#ffffff; --ink:#1f1838; --muted:#5b5473; --accent:#6E46CF; --accent-soft:#efe9ff; --line:#e7e0f5; }
+  @media (prefers-color-scheme: dark){ :root{ --bg:#140f24; --card:#1d1733; --ink:#ece8ff; --muted:#b4abd6; --accent:#b79bff; --accent-soft:#2a2150; --line:#2d2650; } }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;}
+  .wrap{max-width:760px;margin:0 auto;padding:32px 20px 72px;}
+  header{display:flex;align-items:center;gap:14px;margin:12px 0 24px;}
+  .badge{width:52px;height:52px;border-radius:14px;flex:0 0 auto;background:radial-gradient(circle at 50% 40%,#ffc53d 0 28%,var(--accent) 29%);box-shadow:0 6px 18px rgba(110,70,207,.35);}
+  h1{font-size:1.6rem;margin:0;letter-spacing:-.01em}
+  .sub{color:var(--muted);font-size:.92rem;margin-top:2px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px 26px;box-shadow:0 10px 30px rgba(31,24,56,.06);}
+  h2{font-size:1.12rem;margin:28px 0 8px;color:var(--accent)}
+  h2:first-of-type{margin-top:6px}
+  ul,ol{padding-left:20px;margin:8px 0} li{margin:6px 0}
+  a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+  .pill{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:2px 12px;font-size:.8rem;font-weight:600;margin-bottom:4px}
+  .box{background:var(--accent-soft);border-radius:12px;padding:14px 16px;margin:12px 0}
+  code{background:var(--accent-soft);padding:1px 7px;border-radius:7px;font-size:.9em}
+  .foot{color:var(--muted);font-size:.85rem;margin-top:28px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="badge" aria-hidden="true"></div>
+    <div>
+      <span class="pill">Account &amp; data deletion</span>
+      <h1>WhatTheWhat</h1>
+      <div class="sub">Developer: WhatTheWhat Games · App: <code>com.tetranolabs.wordwar</code></div>
+    </div>
+  </header>
+
+  <div class="card">
+    <p>You can delete your WhatTheWhat account and the data associated with it at any time. This page explains
+    how, and what is removed.</p>
+
+    <h2>Delete it yourself, in the app (fastest)</h2>
+    <ol>
+      <li>Open <strong>WhatTheWhat</strong>.</li>
+      <li>Go to <strong>Settings</strong>.</li>
+      <li>Tap <strong>Delete my data</strong> and confirm.</li>
+    </ol>
+    <p>This immediately erases your account and everything tied to it from our server, and resets this device.</p>
+
+    <h2>Request it by email (e.g. if you uninstalled)</h2>
+    <p>If you can no longer open the app, email us and we will delete your account for you:</p>
+    <div class="box">
+      To: <a href="mailto:tetranolabs@gmail.com?subject=Delete%20my%20WhatTheWhat%20account">tetranolabs@gmail.com</a><br>
+      Subject: <em>Delete my WhatTheWhat account</em><br>
+      Include: your <strong>Player ID</strong> if you have it (Settings → Player ID → tap to copy).
+    </div>
+    <p>We complete deletion within <strong>30 days</strong> and email you a confirmation.</p>
+
+    <h2>What is deleted</h2>
+    <ul>
+      <li>Your account and its identifier on our game server.</li>
+      <li>Your coins and gems.</li>
+      <li>Your cosmetics (characters, eggs/bombs) and the look you wear.</li>
+      <li>Your ranked rating and match statistics.</li>
+      <li>Your saved progress and settings on the device you delete from.</li>
+    </ul>
+    <p>We keep no personal data beyond this: WhatTheWhat does not collect your name, email, phone number,
+    location or contacts. Minimal records we must keep for legal or anti-fraud reasons (if any) are retained
+    only as long as the law requires, then removed.</p>
+
+    <h2>Privacy policy</h2>
+    <p>See our <a href="privacy-policy.html">Privacy Policy</a> for the full details of what we collect and why.</p>
+  </div>
+
+  <div class="foot">© 2026 WhatTheWhat Games · WhatTheWhat</div>
+</div>
+</body>
+</html>
